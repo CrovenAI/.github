@@ -4,15 +4,12 @@
 
 <h1 align="center">Intelligent Infrastructure for the 1%</h1>
 
-<br>
-
-
-## what we ship
+### what we ship
 
 We deliver the infrastructure, fr. The stuff under the hood that has to work at 3am when nobody's watching. **AI** that actually knows your business instead of yapping generic answers. **Cloud** that stays up, scales when you blow up, and doesn't cook your budget. **Cybersecurity** that keeps you locked in and the bad actors locked out. Add **data systems**, **automation**, **blockchain**, and the **web and mobile apps** that sit on top, and that's the whole stack, built end to end, no mid.
 
 
-## how it goes
+### how it goes
 
 <table>
   <tr>
@@ -25,7 +22,7 @@ We deliver the infrastructure, fr. The stuff under the hood that has to work at 
 
 <br>
 
-## hit us up
+### hit us up
 
 <p align="center">
   <a href="mailto:info@crovenai.com"><img alt="Email" src="https://img.shields.io/badge/email-info@crovenai.com-B98A3E?style=for-the-badge&labelColor=050401"></a>
