@@ -22,7 +22,6 @@
 
 We deliver the infrastructure, fr. The stuff under the hood that has to work at 3am when nobody's watching. **AI** that actually knows your business instead of yapping generic answers. **Cloud** that stays up, scales when you blow up, and doesn't cook your budget. **Cybersecurity** that keeps you locked in and the bad actors locked out. Add **data systems**, **automation**, **blockchain**, and the **web and mobile apps** that sit on top, and that's the whole stack, built end to end, no mid.
 
-Top-notch only. We don't do demos that fall apart in prod.
 
 ## how it goes
 
