@@ -4,17 +4,6 @@
 
 <h1 align="center">Intelligent Infrastructure for the 1%</h1>
 
-<p align="center">
-  <b>you bring the problem. we ship the system.</b><br>
-  <sub>AI · cloud · cybersecurity · data</sub>
-</p>
-
-<p align="center">
-  <a href="https://www.crovenai.com"><img alt="Website" src="https://img.shields.io/badge/website-crovenai.com-B98A3E?style=flat-square&labelColor=050401"></a>
-  <a href="https://www.linkedin.com/company/crovenai"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-crovenai-B98A3E?style=flat-square&labelColor=050401"></a>
-  <a href="https://x.com/CrovenAi"><img alt="X" src="https://img.shields.io/badge/x-@CrovenAi-B98A3E?style=flat-square&labelColor=050401"></a>
-  <a href="https://www.crovenai.com/careers"><img alt="Careers" src="https://img.shields.io/badge/join-the%20team-B98A3E?style=flat-square&labelColor=050401"></a>
-</p>
 
 <br>
 
